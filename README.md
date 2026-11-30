@@ -49,18 +49,20 @@ OpenRetailSchema is designed to let applications integrate with multiple POS sys
 
 <table>
 <tr>
-<td width="150"><strong>Alertarif</strong><br><sub>Commercial product</sub></td>
-<td><strong>Keep retail prices under control.</strong><br>Monitoring for prices, promotions, margins and retail data quality, with explicit data limitations and understandable results.</td>
+<td width="150"><strong>Alertarif</strong><br><sub>Windows software</sub></td>
+<td><strong>Keep retail prices under control.</strong><br>Monitoring for prices, margins and retail data quality, plus promotion checks on the files you import, with explicit data limitations and understandable results.</td>
 </tr>
 <tr>
-<td width="150"><strong>PlanCaisse</strong><br><sub>Commercial product</sub></td>
+<td width="150"><strong>PlanCaisse</strong><br><sub>Windows software</sub></td>
 <td><strong>The right people at the right time.</strong><br>Checkout-team workforce planning based on operational demand, contracts and real constraints, while keeping schedules understandable and editable by managers.</td>
 </tr>
 <tr>
-<td width="150"><strong>PlanFlux</strong><br><sub>Commercial product</sub></td>
+<td width="150"><strong>PlanFlux</strong><br><sub>Windows software</sub></td>
 <td><strong>Track real cross-team staffing support.</strong><br>Records reinforcement between departments: employee, origin team, destination team, time, duration and reason.</td>
 </tr>
 </table>
+
+**In preparation:** Free Community editions for local price analysis and checkout staff scheduling. Optional Pro services will be priced per store. PlanFlux is moving to a fully free edition. Current downloads retain the terms on the product pages.
 
 ### Product previews
 
@@ -113,7 +115,9 @@ Le projet open source principal est **[OpenRetailSchema](https://github.com/f-bu
 
 ### Produits
 
-- **Alertarif** — surveillance des prix, promotions, marges et qualité des données.
+Les éditions Community gratuites sont en préparation. Les offres Pro seront facultatives, par magasin. PlanFlux évolue vers une édition entièrement gratuite.
+
+- **Alertarif** — surveillance des prix, des marges et de la qualité des données ; contrôle des promotions des fichiers importés.
 - **PlanCaisse** — planification des équipes caisse à partir des besoins réels et des contraintes opérationnelles.
 - **PlanFlux** — suivi des renforts réellement effectués entre services.
 
@@ -142,6 +146,6 @@ Les contributions sont bienvenues, notamment pour la documentation d'API POS, le
 [**OpenRetailSchema**](https://github.com/f-buisson/OpenRetailSchema) ·
 [**contact@f-buisson.com**](mailto:contact@f-buisson.com)
 
-<sub>Commercial products and open-source projects are distributed separately under their respective licenses.</sub>
+<sub>Windows software and open-source projects are distributed separately under their respective licenses.</sub>
 
 </div>
