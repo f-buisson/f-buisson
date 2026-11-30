@@ -50,7 +50,7 @@ OpenRetailSchema is designed to let applications integrate with multiple POS sys
 <table>
 <tr>
 <td width="150"><strong>Alertarif</strong><br><sub>Windows software</sub></td>
-<td><strong>Keep retail prices under control.</strong><br>Monitoring for prices, promotions, margins and retail data quality, with explicit data limitations and understandable results.</td>
+<td><strong>Keep retail prices under control.</strong><br>Monitoring for prices, margins and retail data quality, plus promotion checks on the files you import, with explicit data limitations and understandable results.</td>
 </tr>
 <tr>
 <td width="150"><strong>PlanCaisse</strong><br><sub>Windows software</sub></td>
@@ -117,7 +117,7 @@ Le projet open source principal est **[OpenRetailSchema](https://github.com/f-bu
 
 Les éditions Community gratuites sont en préparation. Les offres Pro seront facultatives, par magasin. PlanFlux évolue vers une édition entièrement gratuite.
 
-- **Alertarif** — surveillance des prix, promotions, marges et qualité des données.
+- **Alertarif** — surveillance des prix, des marges et de la qualité des données ; contrôle des promotions des fichiers importés.
 - **PlanCaisse** — planification des équipes caisse à partir des besoins réels et des contraintes opérationnelles.
 - **PlanFlux** — suivi des renforts réellement effectués entre services.
 
@@ -146,6 +146,6 @@ Les contributions sont bienvenues, notamment pour la documentation d'API POS, le
 [**OpenRetailSchema**](https://github.com/f-buisson/OpenRetailSchema) ·
 [**contact@f-buisson.com**](mailto:contact@f-buisson.com)
 
-<sub>Windows softwares and open-source projects are distributed separately under their respective licenses.</sub>
+<sub>Windows software and open-source projects are distributed separately under their respective licenses.</sub>
 
 </div>
