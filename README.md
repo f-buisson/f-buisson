@@ -14,6 +14,22 @@
 
 ---
 
+## Alertarif · 15 secondes en magasin
+
+<a href="https://f-buisson.com/alertarif"><img align="left" src="./docs/img/alertarif.gif" width="172" alt="Démonstration Alertarif : une bouteille à 1,80 € passe à 10,80 €"></a>
+
+**10,80 € la bouteille d’eau ?**
+
+C’est le prix du pack de six. Dans ce magasin fictif, le prix à l’unité vient de passer de 1,80 € à 10,80 €. Alertarif signale la hausse de 500 %. À vous de vérifier si elle était prévue.
+
+**[Découvrir Alertarif pour Windows](https://f-buisson.com/alertarif)** · [Télécharger la vidéo (MP4, 2 Mo)](https://raw.githubusercontent.com/f-buisson/f-buisson/main/docs/video/Alertarif-Fil.mp4)
+
+*Did the six-pack price end up on a single bottle? [See how Alertarif flags price changes](https://f-buisson.com/en/alertarif).*
+
+<br clear="left">
+
+---
+
 ## Featured open-source work
 
 ### [OpenRetailSchema](https://github.com/f-buisson/OpenRetailSchema)
