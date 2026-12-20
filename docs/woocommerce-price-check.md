@@ -11,3 +11,5 @@ Compare up to 500 rows per list by SKU, even if the rows are in different orders
 5. Check pack sizes and promotion dates manually. Correct the source file only after confirming the change.
 
 For recurring CSV price checks, [explore Alertarif for Windows](https://f-buisson.com/en/alertarif?utm_source=github&utm_medium=referral&utm_campaign=sku_guide). The workbook works independently.
+
+[Exercise without Excel · Spot a pack price on a single item](./alertarif-six-pack.md)

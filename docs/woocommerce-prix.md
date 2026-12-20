@@ -23,3 +23,5 @@ Le classeur répond à une question simple. Quels prix ont changé entre deux li
 Le calcul se fait dans le tableur. Aucun fichier ne doit être envoyé à F-Buisson. Pas de connexion à la boutique, de modification de prix ni de contrôle automatique des dates. Le rapprochement ignore les majuscules et minuscules. Cette fiche indépendante complète le [défi des trois étiquettes](./controle-prix-magasin.md).
 
 [Signaler une difficulté sans joindre de catalogue](mailto:support@f-buisson.com?subject=Classeur%20tarifs)
+
+[Exercice sans Excel · Reconnaître une confusion entre unité et pack](./alertarif-pack.md)
