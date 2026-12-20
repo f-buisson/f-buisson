@@ -28,6 +28,8 @@ C’est le prix du pack de six. Dans ce magasin fictif, le prix à l’unité vi
 
 <br clear="left">
 
+**[WooCommerce · Compare prices by SKU](./docs/woocommerce-price-check.md)** · Free Excel workbook with a review dashboard and sample data (French interface).
+
 **[WooCommerce · Vérifier deux listes de prix par SKU](./docs/woocommerce-prix.md)** · Classeur gratuit sans macros, 500 lignes par liste, exemple inclus.
 
 **[Défi en équipe · Trouvez les deux erreurs sur trois étiquettes](./docs/controle-prix-magasin.md)** · Corrigé et fiche de contrôle en magasin · [Suivre F-Buisson sur Facebook](https://www.facebook.com/profile.php?id=61597526803041)
