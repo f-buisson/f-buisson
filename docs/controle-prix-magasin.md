@@ -43,3 +43,9 @@ Le tarif de la sauce reste à 2,49 €. La remise de 20 % sur le café vient de 
 Alertarif signale les changements de prix à vérifier. L’exercice ci-dessus illustre aussi les contrôles complémentaires à faire en magasin.
 
 [Découvrir les logiciels F-Buisson](https://f-buisson.com/?utm_source=github&utm_medium=referral&utm_campaign=defi_etiquettes) · [Retrouver F-Buisson sur Facebook](https://www.facebook.com/profile.php?id=61597526803041)
+
+## Fiche à garder en rayon
+
+[Ouvrir la fiche en grand pour la partager ou l’imprimer](./img/controles-prix-rayon.png)
+
+<img src="./img/controles-prix-rayon.png" alt="Contrôler l’unité de vente, la virgule, le début ou la fin de promotion puis le prix au scan." width="480">
