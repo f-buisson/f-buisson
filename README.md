@@ -14,6 +14,18 @@
 
 ---
 
+## PlanCaisse · Une absence à 20 minutes de l’ouverture
+
+**8 h 10. Deux caisses à ouvrir et un accueil à assurer. Qui prend la caisse 2 ?**
+
+Dans ce scénario fictif, la responsable conserve les deux postes déjà couverts et vérifie une proposition de remplacement avant de valider le planning.
+
+[**Voir le scénario en 20 secondes (MP4)**](https://raw.githubusercontent.com/f-buisson/f-buisson/main/docs/video/PlanCaisse-Absence.mp4) · [**Être prévenu de la réouverture de l’essai**](https://f-buisson.com/plancaisse?utm_source=github&utm_medium=community&utm_campaign=absence_ouverture)
+
+*The trial is currently suspended. [Explore PlanCaisse for checkout teams](https://f-buisson.com/en/plancaisse).*
+
+---
+
 ## Alertarif · 15 secondes en magasin
 
 <a href="https://f-buisson.com/alertarif"><img align="left" src="./docs/img/alertarif.gif" width="172" alt="Démonstration Alertarif : une bouteille à 1,80 € passe à 10,80 €"></a>
