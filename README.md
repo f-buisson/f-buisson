@@ -18,7 +18,7 @@
 
 **8 h 10. Deux caisses à ouvrir et un accueil à assurer. Qui prend la caisse 2 ?**
 
-Dans ce scénario fictif, la responsable conserve les deux postes déjà couverts et vérifie une proposition de remplacement avant de valider le planning.
+[**Choisir un remplaçant et vérifier le planning**](./docs/plancaisse-absence.md) · Exercice sur téléphone, sans compte ni installation. Et si le renfort arrive 15 minutes en retard ?
 
 [**Voir le scénario en 20 secondes (MP4)**](https://raw.githubusercontent.com/f-buisson/f-buisson/main/docs/video/PlanCaisse-Absence.mp4) · [Découvrir PlanCaisse](https://f-buisson.com/plancaisse?utm_source=github&utm_medium=community&utm_campaign=absence_ouverture)
 
