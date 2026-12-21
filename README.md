@@ -20,9 +20,15 @@
 
 Dans ce scénario fictif, la responsable conserve les deux postes déjà couverts et vérifie une proposition de remplacement avant de valider le planning.
 
-[**Voir le scénario en 20 secondes (MP4)**](https://raw.githubusercontent.com/f-buisson/f-buisson/main/docs/video/PlanCaisse-Absence.mp4) · [**Être prévenu de la réouverture de l’essai**](https://f-buisson.com/plancaisse?utm_source=github&utm_medium=community&utm_campaign=absence_ouverture)
+[**Voir le scénario en 20 secondes (MP4)**](https://raw.githubusercontent.com/f-buisson/f-buisson/main/docs/video/PlanCaisse-Absence.mp4) · [Découvrir PlanCaisse](https://f-buisson.com/plancaisse?utm_source=github&utm_medium=community&utm_campaign=absence_ouverture)
 
-*The trial is currently suspended. [Explore PlanCaisse for checkout teams](https://f-buisson.com/en/plancaisse).*
+**Vous gérez le planning des caisses ?** L’essai est suspendu. [Préparer un e-mail pour être prévenu de la réouverture](mailto:contact@f-buisson.com?subject=PlanCaisse%20%E2%80%93%20R%C3%A9ouverture%20de%20l%E2%80%99essai&body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20recevoir%20un%20e-mail%20lorsque%20l%E2%80%99essai%20de%20PlanCaisse%20sera%20de%20nouveau%20disponible.%0D%0A%0D%0AMerci%20!). Relisez le message et envoyez-le pour confirmer votre demande.
+
+Si votre messagerie ne s’ouvre pas, écrivez à **contact@f-buisson.com** en reprenant ce message.
+
+> Bonjour, je souhaite recevoir un e-mail lorsque l’essai de PlanCaisse sera de nouveau disponible. Merci !
+
+*The trial is suspended. [Explore PlanCaisse](https://f-buisson.com/en/plancaisse) or email contact@f-buisson.com to request a reopening notice.*
 
 ---
 
